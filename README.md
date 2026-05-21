@@ -1,56 +1,57 @@
-# Welcome to your Expo app 👋
+# Dance Booking App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Mobilalkalmazás táncórák böngészésére és foglalására React Native és Expo használatával.
 
-## Get started
+Az ötlet azért jött, mert a párom versenytáncos és táncot tanít minden korosztálynak. Nagyon hasznosnak találna egy ilyen appot a mindennapokban és meg szerettem volna neki mutatni, hogy ez egy nagyon egyszerűen megvalósítható dolog!
 
-1. Install dependencies
+## Funkciók
 
-   ```bash
-   npm install
-   ```
+- Bejelentkezés
+- Admin és user szerepkör
+- Admiként: Táncórák létrehozása, szerkesztése, törlése
+- Userként: Foglalás és lemondás
+- Keresés és rendezés
+- AsyncStorage alapú adattárolás
+- Unit és integration tesztek
 
-2. Start the app
+## Használt technológiák
 
-   ```bash
-   npx expo start
-   ```
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- Context API
+- AsyncStorage
+- Jest
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Telepítés
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+```bash
+npx expo start --clear
+```
 
-### Other setup steps
+## Tesztek futtatása
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+npm test
+```
 
-## Learn more
+## Teszt felhasználók
 
-To learn more about developing your project with Expo, look at the following resources:
+### Admin
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Email: admin@test.com
+Jelszó: 1234
 
-## Join the community
+### User
 
-Join our community of developers creating universal apps.
+Email: user@test.com
+Jelszó: 1234
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Készítette
+
+Méhes Anna
